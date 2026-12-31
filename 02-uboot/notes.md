@@ -1,5 +1,7 @@
 💻 Homework Solutions for Rpi: U-Boot Build from Source
 
+> I ran every step on my own hardware. I used Claude to explain concepts, help debug problems and draft parts of my notes.
+
 ## Task 1.1
 
 - Question: what is the trade-off between a full clone and a shallow, single-branch clone? When would each matter?
